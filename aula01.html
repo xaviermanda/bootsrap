@@ -6,164 +6,76 @@
         <title>Bootstrap - JQuery</title>
         <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css">
         <link rel="stylesheet" href="css/estilos.css">
+
+
+<style>
+        
+        .navbar-black {
+            background-color: #000000;
+        }
+
+       
+        .navbar-brand img {
+            height: 80px; 
+            width: 150px;  
+            object-fit: contain;
+        }
+    </style>
+
+
+
     </head>
     <body>
-        <nav class="navbar navbar-expand-lg navbar-dark bg-danger mb-4">
-            <a class="navbar-brand" href="index.html">Logo da empresa</a>
-            <button
-                class="navbar-toggler"
-                type="button"
-                data-toggle="collapse"
-                data-target="#navbarNav"
-                aria-controls="navbarNav"
-                aria-expanded="false"
-                aria-label="Alterna navegação"
-            >
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav">
-                    <li class="nav-item">
-                        <a class="nav-link" href="index.html">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="sobre.html">Sobre</a>
-                    </li>
-                    <li class="nav-item active">
-                        <a class="nav-link" href="aula01.html">Aula 01</a>
-                    </li>
-                </ul>
-            </div>
-        </nav>
-        <div class="container mb-3">
-            <div class="row mb-3">
-                <div class="col-md-12 col-sm-12 mb-2">
-                    <div class="alert alert-primary" role="alert" id="teste1">
-                        <p>Um texto aqui.</p>
-                    </div>
-                    <button id="esconder" class="btn btn-danger">
-                        Esconder
-                    parágrafo
-                    </button>
-                    <button id="mostrar" class="btn btn-primary">
-                        Mostrar
-                    parágrafo
-                    </button>
-                </div>
-            </div>
-            <div class="row mb-3">
-                <div class="col-md-12 col-sm-12 mb-2">
-                    <div class="alert alert-warning" role="alert" id="teste2">
-                        <p>Um texto aqui.</p>
-                    </div>
-                    <button id="alterarCSS" class="btn btn-warning">
-                        Alterar
-                    CSS
-                    </button>
-                </div>
-            </div>
-            <div class="row mb-3">
-                <div class="col-md-12 col-sm-12 mb-2">
-                    <div class="alert alert-success" role="alert" id="teste3">
-                        <p>Um texto aqui.</p>
-                    </div>
-                    <button id="alterarClass" class="btn btn-success">
-                        Alterar
-                    Class
-                    </button>
-                </div>
-            </div>
-            <div class="row mb-3">
-                <div class="col-md-12 col-sm-12 mb-2">
-                    <p>
-                        <a
-                            href="https://www.cps.sp.gov.br/"
-                            id="link"
-                            title="Centro Paula Souza"
-                            target="_blank"
-                        >CPS</a>
-                    </p>
-                    <button id="alternar1" class="btn btn-danger">
-                        Alternar
-                    CPS
-                    </button>
-                    <button id="alternar2" class="btn btn-primary">
-                        Alternar
-                    Fatec
-                    </button>
-                </div>
-            </div>
-        </div>
-        <div class="container">
-            <div class="row">
-                <div class="col-md-6 col-sm-12 mb-3">
-                    <div class="card">
-                        <h5 class="card-header">Destaque</h5>
-                        <div class="card-body">
-                            <h5 class="card-title">Título especial</h5>
-                            <p class="card-text">
-                                Com suporte a texto embaixo, que funciona como uma introdução a um conteúdo
-                            adicional.
-                            </p>
-                            <a href="#" class="btn btn-primary">Visitar</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-sm-12 mb-3">
-                    <div class="card">
-                        <h5 class="card-header">Destaque</h5>
-                        <div class="card-body">
-                            <h5 class="card-title">Título especial</h5>
-                            <p class="card-text">
-                                Com suporte a texto embaixo, que funciona como uma introdução a um conteúdo
-                            adicional.
-                            </p>
-                            <a href="#" class="btn btn-primary">Visitar</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-md-4 col-sm-12 mb-3">
-                    <div class="card">
-                        <h5 class="card-header">Destaque</h5>
-                        <div class="card-body">
-                            <h5 class="card-title">Título especial</h5>
-                            <p class="card-text">
-                                Com suporte a texto embaixo, que funciona como uma introdução a um conteúdo
-                            adicional.
-                            </p>
-                            <a href="#" class="btn btn-primary">Visitar</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-sm-12 mb-3">
-                    <div class="card">
-                        <h5 class="card-header">Destaque</h5>
-                        <div class="card-body">
-                            <h5 class="card-title">Título especial</h5>
-                            <p class="card-text">
-                                Com suporte a texto embaixo, que funciona como uma introdução a um conteúdo
-                            adicional.
-                            </p>
-                            <a href="#" class="btn btn-primary">Visitar</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4 col-sm-12 mb-3">
-                    <div class="card">
-                        <h5 class="card-header">Destaque</h5>
-                        <div class="card-body">
-                            <h5 class="card-title">Título especial</h5>
-                            <p class="card-text">
-                                Com suporte a texto embaixo, que funciona como uma introdução a um conteúdo
-                            adicional.
-                            </p>
-                            <a href="#" class="btn btn-primary">Visitar</a>
-                        </div>
-                    </div>
-                </div>
-            </div>
+        <nav class="navbar navbar-expand-lg navbar-dark navbar-black mb-4">
+    <a class="navbar-brand" href="#">
+    <img src="ChatGPT Image 11 de ago. de 2025, 09_13_26.png" alt="Ma Boutique">
+</a>
+    <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Alterna navegação">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav">
+            <li class="nav-item">
+                <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="sobre.html">Catálogo</a>
+            </li>
+            <li class="nav-item active">
+                <a class="nav-link" href="aula01.html">Fale Conosco</a>
+            </li>
+        </ul>
+    </div>
+</nav>
+     <div class="container my-5">
+  <h2 class="text-center mb-4">Fale Conosco</h2>
+  <p class="text-center mb-5">Tem dúvidas, sugestões ou deseja saber mais sobre nossas coleções? Preencha o formulário abaixo e entraremos em contato!</p>
+
+  <form>
+    <div class="form-group">
+      <label for="nome">Nome</label>
+      <input type="text" class="form-control" id="nome" placeholder="Digite seu nome" required>
+    </div>
+
+    <div class="form-group">
+      <label for="email">E-mail</label>
+      <input type="email" class="form-control" id="email" placeholder="Digite seu e-mail" required>
+    </div>
+
+    <div class="form-group">
+      <label for="assunto">Assunto</label>
+      <input type="text" class="form-control" id="assunto" placeholder="Digite o assunto" required>
+    </div>
+
+    <div class="form-group">
+      <label for="mensagem">Mensagem</label>
+      <textarea class="form-control" id="mensagem" rows="5" placeholder="Escreva sua mensagem" required></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-dark btn-lg btn-block">Enviar Mensagem</button>
+  </form>
+</div>
         </div>
         <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js"></script>
         <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.14.3/umd/popper.min.js"></script>
